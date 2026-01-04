@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Classic Surgicals</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Classic <span>Surgicals</span></a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">2</span>
+                </a>
+                <a href="login.html"><i class="fas fa-user"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart">
+        <div class="container">
+            <h1>Shopping Cart</h1>
+            
+            <div class="cart-items">
+                <!-- Cart Item 1 -->
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="images/scalpel.jpg" alt="Surgical Scalpel Set">
+                    </div>
+                    <div class="cart-item-details">
+                        <h3>Surgical Scalpel Set</h3>
+                        <p>Premium surgical scalpel set with 10 different blade types</p>
+                    </div>
+                    <div class="cart-item-price">$45.99</div>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn minus">-</button>
+                        <input type="text" class="cart-item-quantity" value="1" min="1">
+                        <button class="quantity-btn plus">+</button>
+                    </div>
+                    <div class="cart-item-remove">
+                        <a href="#" class="remove-item" data-id="1">Remove</a>
+                    </div>
+                </div>
+                
+                <!-- Cart Item 2 -->
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="images/gloves.jpg" alt="Nitrile Medical Gloves">
+                    </div>
+                    <div class="cart-item-details">
+                        <h3>Nitrile Medical Gloves</h3>
+                        <p>Disposable nitrile gloves, 100 pieces per box</p>
+                    </div>
+                    <div class="cart-item-price">$12.99</div>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn minus">-</button>
+                        <input type="text" class="cart-item-quantity" value="1" min="1">
+                        <button class="quantity-btn plus">+</button>
+                    </div>
+                    <div class="cart-item-remove">
+                        <a href="#" class="remove-item" data-id="2">Remove</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span>$58.98</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping:</span>
+                    <span>$8.99</span>
+                </div>
+                <div class="summary-row">
+                    <span>Tax:</span>
+                    <span>$4.72</span>
+                </div>
+                <div class="summary-row summary-total">
+                    <span>Total:</span>
+                    <span>$72.69</span>
+                </div>
+                
+                <div class="cart-actions" style="margin-top: 20px; text-align: right;">
+                    <a href="shop.html" class="btn">Continue Shopping</a>
+                    <a href="checkout.html" class="btn btn-secondary">Proceed to Checkout</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <p>Classic Surgicals is a leading provider of high-quality surgical instruments and medical supplies. We are committed to excellence in healthcare and providing medical professionals with the tools they need.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Product Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Surgical Instruments</a></li>
+                        <li><a href="shop.html">Medical Gloves</a></li>
+                        <li><a href="shop.html">Face Masks</a></li>
+                        <li><a href="shop.html">Syringes</a></li>
+                        <li><a href="shop.html">Surgical Scissors</a></li>
+                        <li><a href="shop.html">Diagnostic Equipment</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical Plaza, Healthcare District, City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@classicsurgicals.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Classic Surgicals. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Cart functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Quantity selector functionality
+            const minusBtns = document.querySelectorAll('.quantity-btn.minus');
+            const plusBtns = document.querySelectorAll('.quantity-btn.plus');
+            const quantityInputs = document.querySelectorAll('.cart-item-quantity');
+            
+            minusBtns.forEach((btn, index) => {
+                btn.addEventListener('click', function() {
+                    let value = parseInt(quantityInputs[index].value);
+                    if(value > 1) {
+                        quantityInputs[index].value = value - 1;
+                        updateCartTotal();
+                    }
+                });
+            });
+            
+            plusBtns.forEach((btn, index) => {
+                btn.addEventListener('click', function() {
+                    let value = parseInt(quantityInputs[index].value);
+                    quantityInputs[index].value = value + 1;
+                    updateCartTotal();
+                });
+            });
+            
+            // Remove item functionality
+            const removeItems = document.querySelectorAll('.remove-item');
+            removeItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const itemId = this.getAttribute('data-id');
+                    // In a real implementation, this would remove the item from cart
+                    // For now, we'll just remove the element from the DOM
+                    this.closest('.cart-item').remove();
+                    updateCartTotal();
+                    updateCartCount();
+                });
+            });
+            
+            // Update cart count
+            function updateCartCount() {
+                const cartItems = document.querySelectorAll('.cart-item');
+                const cartCount = document.querySelector('.cart-count');
+                cartCount.textContent = cartItems.length;
+            }
+            
+            // Update cart total
+            function updateCartTotal() {
+                // In a real implementation, this would recalculate the total
+                // For this static implementation, we'll just keep the values as they are
+            }
+            
+            // Initialize cart count
+            updateCartCount();
+        });
+    </script>
+</body>
+</html>
